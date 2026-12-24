@@ -1,0 +1,22 @@
+# Изградена папка за објавување (npm run build)
+dist/
+node_modules/
+
+# Податоци и лозинка од панелот на овој компјутер
+panel-data/
+.netlify
+
+# Сирови снимки и фотографии од салата: само за изработка на макетата, никогаш на сајтот
+*.MOV
+*.mov
+*.mp4
+*.HEIC
+*.heic
+video/
+src-media/
+nove slike gym/
+
+# Тајни
+.env*
+*.pem
+*.key

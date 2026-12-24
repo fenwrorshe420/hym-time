@@ -1,0 +1,13 @@
+{
+  "name": "gymtime-olympia",
+  "private": true,
+  "description": "Static site. After any change in css, js or src: npm run build",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

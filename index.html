@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Gym Time Olympia | Фитнес и групни тренинзи – Тафталиџе, Скопје</title>
+  <meta name="description" content="Gym Time Olympia – фитнес и групни тренинзи во ТЦ Олимпико, Тафталиџе, Скопје. Модерна опрема, функционален тренинг и одлична атмосфера.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gymtimeolympia.mk/">
+  <link rel="alternate" hreflang="mk" href="https://gymtimeolympia.mk/">
+  <link rel="alternate" hreflang="en" href="https://gymtimeolympia.mk/en/">
+  <link rel="alternate" hreflang="x-default" href="https://gymtimeolympia.mk/">
+
+  <!-- Споделување (Facebook, Instagram, Viber, WhatsApp...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="mk_MK">
+  <meta property="og:site_name" content="Gym Time Olympia">
+  <meta property="og:title" content="Gym Time Olympia | Фитнес и групни тренинзи во Тафталиџе">
+  <meta property="og:description" content="Фитнес и групни тренинзи во ТЦ Олимпико, Тафталиџе, Скопје. Отворено секој ден од 06:00.">
+  <meta property="og:url" content="https://gymtimeolympia.mk/">
+  <meta property="og:image" content="https://gymtimeolympia.mk/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Фонтови хостирани локално (без барања кон Google) -->
+  <link rel="preload" href="fonts/oswald-lat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.min.css?v=40dbf6aa4f">
+
+  <!-- Податоци за Google (бизнис, адреса, работно време) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Gym Time Olympia",
+    "url": "https://gymtimeolympia.mk/",
+    "logo": "https://gymtimeolympia.mk/img/icon-192.png",
+    "image": "https://gymtimeolympia.mk/img/og.jpg",
+    "telephone": "+38978249903",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ТЦ Олимпико, Тафталиџе",
+      "addressLocality": "Скопје",
+      "postalCode": "1000",
+      "addressCountry": "MK"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "06:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "06:00", "closes": "22:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/gymtimeolympia/"]
+  }
+  </script>
+  <script>
+    document.documentElement.classList.add("js");
+    // Интро анимација (без JavaScript нема интро, страницата се гледа веднаш; по смена на јазикот не се повторува)
+    if (!/[?&]nointro/.test(location.search) && !document.referrer.startsWith(location.origin + "/")) document.documentElement.classList.add("has-intro");
+    // Прво отворање: најпрво се црта само почетокот, а деловите под него ги додава main.js еден по еден веднаш потоа.
+    // При освежување, враќање назад или линк до дел од страницата сè е тука од почеток, за да се застане на точното место
+    { const r = document.documentElement, n = performance.getEntriesByType("navigation")[0]; if (n && n.type === "navigate" && !location.hash) { r.classList.add("nap"); setTimeout(() => r.classList.remove("nap"), 4000); } }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Прескокни до содржината</a>
+
+  <!-- ИНТРО АНИМАЦИЈА -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <!-- горната половина ја носи шипката и заминува нагоре, долната паѓа надолу -->
+    <div class="intro__half intro__half--top">
+      <div class="intro__word"><span>GYM TIME</span></div>
+      <div class="intro__barbell">
+        <i class="intro__shaft"></i>
+        <div class="intro__side"><i></i><i></i><i></i><i></i></div>
+        <div class="intro__side intro__side--r"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+    <div class="intro__half intro__half--low">
+      <div class="intro__word intro__word--low"><span>OLYMPIA</span></div>
+      <span class="intro__skip">Допри за прескокнување</span>
+    </div>
+  </div>
+
+  <!-- НАВИГАЦИЈА: на компјутер лента со копчиња, на телефон мени што се спушта од заглавието -->
+  <!-- мора да остане <header> со цврста боја: од него Safari на iPhone ја зема бојата зад часовникот (види README) -->
+  <header class="nav" id="nav">
+    <div class="container nav__bar">
+      <a href="#pocetna" class="logo"><img src="img/logo.webp" alt="" width="34" height="34" class="logo__img">GYM TIME <span>OLYMPIA</span></a>
+      <button type="button" class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Отвори мени">
+        <span class="nav__word" aria-hidden="true"><b>Мени</b><b>Затвори</b></span>
+        <span class="nav__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Главно мени">
+        <div class="nav__sheet">
+          <div class="nav__track">
+            <span class="nav__glide" aria-hidden="true"></span>
+            <ul class="nav__list">
+              <li><a href="#3d-tura"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 2.8l8.5 4.8v8.8L12 21.2l-8.5-4.8V7.6z"/><path pathLength="1" d="M3.5 7.6l8.5 4.8 8.5-4.8"/><path pathLength="1" d="M12 12.4v8.8"/></svg><span>3D сала</span></a></li>
+              <li><a href="#za-nas"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path pathLength="1" d="M2.5 20c.6-3.7 3.2-5.6 6.5-5.6s5.9 1.9 6.5 5.6"/><path pathLength="1" d="M15.8 4.2a3.5 3.5 0 0 1 0 6.6"/><path pathLength="1" d="M18 14.9c1.9.8 3.1 2.5 3.5 5.1"/></svg><span>За нас</span></a></li>
+              <li><a href="#programi"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6.8 6v12"/><path pathLength="1" d="M17.2 6v12"/><path pathLength="1" d="M3.2 9v6"/><path pathLength="1" d="M20.8 9v6"/><path pathLength="1" d="M6.8 12h10.4"/></svg><span>Програми</span></a></li>
+              <li><a href="#kalkulator"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M6 3h12a1.5 1.5 0 0 1 1.5 1.5v15A1.5 1.5 0 0 1 18 21H6a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 6 3z"/><path pathLength="1" d="M8 7.5h8"/><path pathLength="1" d="M8 12.2h.01"/><path pathLength="1" d="M12 12.2h.01"/><path pathLength="1" d="M16 12.2h.01"/><path pathLength="1" d="M8 16.6h.01"/><path pathLength="1" d="M12 16.6h.01"/><path pathLength="1" d="M16 16.6h.01"/></svg><span>Калкулатор</span></a></li>
+              <li><a href="#ceni"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12.8 3.5h6.2A1.5 1.5 0 0 1 20.5 5v6.2a2 2 0 0 1-.6 1.4l-7.3 7.3a2 2 0 0 1-2.8 0l-5.7-5.7a2 2 0 0 1 0-2.8l7.3-7.3a2 2 0 0 1 1.4-.6z"/><path pathLength="1" d="M16.2 7.8h.01"/></svg><span>Цени</span></a></li>
+              <li><a href="#rabotno-vreme"><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 21.5s7-5.8 7-11.3a7 7 0 1 0-14 0c0 5.5 7 11.3 7 11.3z"/><path pathLength="1" d="M12 12.7a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg><span>Контакт</span></a></li>
+            </ul>
+          </div>
+          <div class="nav__foot">
+            <a href="#rabotno-vreme" class="status" data-status><i></i><span>Работиме секој ден од 06:00</span></a>
+            <a href="tel:078249903" class="btn">Јави се</a>
+            <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn btn--ghost">Пиши ни</a>
+          </div>
+        </div>
+      </nav>
+      <!-- јазик: англиските страници ги прави npm run build од src/en.mjs -->
+      <a class="lang" href="/en/" hreflang="en" aria-label="МК EN: English version"><span class="lang__pill" aria-hidden="true"><i></i><b>МК</b> <b>EN</b></span></a>
+      <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn btn--small nav__cta">Пробен тренинг</a>
+    </div>
+  </header>
+  <div class="scrim" id="navScrim"></div>
+
+  <main id="main" tabindex="-1"><!--[notice]--><!--[/notice]-->
+  <!-- ПОЧЕТНА: дигач од светлечка линија (src/lifter.js). .lifter__fit е местото на дигачот: од него ја зема големината -->
+  <section class="hero" id="pocetna">
+    <div class="hero__bg" aria-hidden="true"><div class="hero__grid"></div><div class="hero__spot"><svg><use href="#g-teg"/></svg></div></div>
+    <canvas class="lifter" aria-hidden="true"></canvas>
+    <div class="lifter__fit" aria-hidden="true"></div>
+    <div class="hud hero-in" aria-hidden="true"></div>
+    <div class="hero__text">
+      <div class="hero__top hero-in"><a href="#rabotno-vreme" class="status" data-status><i></i><span>Работиме секој ден од 06:00</span></a>
+      <p class="hero__tag">ТЦ Олимпико · Тафталиџе · Скопје</p></div>
+      <h1 class="hero-in">GYM TIME <span>OLYMPIA</span></h1>
+      <p class="hero__sub hero-in">Фитнес и групни тренинзи<span>. Твојата теретана</span> во Тафталиџе.</p>
+    </div>
+    <div class="hero__actions">
+      <div class="hero__cta hero-in">
+        <span class="pulse"><a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn">Дојди на пробен тренинг</a></span>
+        <a href="#ceni" class="btn btn--ghost">Види цени</a>
+      </div>
+    </div>
+
+    <ul class="stats hero-in">
+      <li><b data-count="550">550<small>м²</small></b><span>простор</span></li>
+      <li><b data-count="7">7<small>/7</small></b><span>отворено</span></li>
+      <li><b data-count="4.5" data-decimals="1">4,5<small>k</small></b><span>следбеници</span></li>
+      <li class="stats__go"><a href="#3d-tura">3D сала<i aria-hidden="true">↓</i></a></li>
+    </ul>
+  </section>
+
+  <!-- ЛЕНТА -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track"><div class="marquee__group"><span>Фитнес</span><span>Групни тренинзи</span><span>Функционален</span><span>пон–пет 06–23</span><span>Тафталиџе</span></div></div>
+  </div>
+
+  <!-- 3D САЛА: додека се вчитува js/tour.js, на нејзиното место стои скелет (img/sala-*.svg, ги прави npm run build) -->
+  <section class="tour3d" aria-labelledby="hallTitle" data-mode="top">
+    <div class="container hall__head">
+      <div>
+        <p class="eyebrow">3D сала</p>
+        <h2 id="hallTitle">Прошетај <span>низ салата</span></h2>
+      </div>
+      <div class="hall__side">
+        <p class="hall__sub">Разгледај ја теретаната пред да дојдеш. Секоја справа е на своето место.</p>
+        <ul class="hall__facts">
+          <li><b data-count="550">550</b> <span>м²</span></li>
+          <li><b>2</b> <span>сали</span></li>
+          <li><b>9</b> <span>мускулни групи</span></li>
+        </ul>
+      </div>
+    </div>
+    <!-- рамка: сцената, местото за салата и мускулните групи -->
+    <div class="hall__frame">
+    <div class="tour3d__stage" id="3d-tura">
+      <div class="tour3d__pins"></div>
+      <button type="button" class="tour3d__done" aria-label="Готово, излези од 3D салата">Готово</button>
+      <div class="tour3d__modes" role="group" aria-label="Поглед">
+        <button type="button" data-mode="top" aria-pressed="true">Цела сала</button>
+        <button type="button" data-mode="walk" aria-pressed="false" hidden>Прошетка</button>
+      </div>
+      <p class="tour3d__hint"><span class="t-top">Влечи за вртење · <span class="t-touch">штипни</span><span class="t-mouse">тркалце</span> за зум · допри справа</span><span class="t-lit">Допри справа што свети за опис и видео</span><span class="t-walk">Влечи за да гледаш · допри го подот за да одиш</span></p>
+      <div class="tour3d__card" hidden>
+        <h3 aria-level="2" aria-live="polite"></h3>
+        <button type="button" class="tour3d__close" aria-label="Затвори и врати се назад">✕</button>
+        <div class="tour3d__body"><p></p><div class="tour3d__vids"></div></div>
+      </div>
+    </div>
+    <!-- слободното место за салата додека само се гледа: од него ја зема големината и js/tour.js -->
+    <div class="tour3d__fit">
+      <div class="tour3d__ghost" aria-hidden="true"><i></i></div>
+      <p class="tour3d__loading" role="status">Се вчитува 3D салата…</p>
+      <p class="tour3d__fallback">Твојот прелистувач не може да прикаже 3D. Пробај во Chrome или Safari.</p>
+      <button type="button" class="tour3d__again btn">Вчитај ја салата повторно</button>
+      <button type="button" class="tour3d__start btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l8.5 4.8v8.8L12 21.2l-8.5-4.8V7.6z"/><path d="M3.5 7.6l8.5 4.8 8.5-4.8"/><path d="M12 12.4v8.8"/></svg>Допри и истражи</button>
+    </div>
+
+    <div class="hall__pick">
+      <div class="container">
+        <div class="hall__ask">
+          <h2 id="tour3dAsk">Што сакаш да тренираш?</h2>
+          <p>Избери мускулна група и ќе светнат справите за неа. Допри справа за опис и видео.</p>
+        </div>
+        <!-- истите групи се во src/exercises.js; npm run build проверува дали се совпаѓаат -->
+        <div class="tour3d__chips" role="group" aria-labelledby="tour3dAsk">
+          <button type="button" class="chip" data-group="gradi" aria-pressed="false"><i></i><span>Гради</span></button>
+          <button type="button" class="chip" data-group="grb" aria-pressed="false"><i></i><span>Грб</span></button>
+          <button type="button" class="chip" data-group="ramena" aria-pressed="false"><i></i><span>Рамења</span></button>
+          <button type="button" class="chip" data-group="biceps" aria-pressed="false"><i></i><span>Бицепс</span></button>
+          <button type="button" class="chip" data-group="triceps" aria-pressed="false"><i></i><span>Трицепс</span></button>
+          <button type="button" class="chip" data-group="stomak" aria-pressed="false"><i></i><span>Стомак</span></button>
+          <button type="button" class="chip" data-group="noze" aria-pressed="false"><i></i><span>Нозе</span></button>
+          <button type="button" class="chip" data-group="zadnik" aria-pressed="false"><i></i><span>Задник</span></button>
+          <button type="button" class="chip" data-group="kardio" aria-pressed="false"><i></i><span>Кардио</span></button>
+        </div>
+        <div class="tour3d__info" hidden><div aria-live="polite"><h3></h3><p></p></div><div class="tour3d__list"></div></div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ЗОШТО НИЕ -->
+  <!-- .gymbg: анимации во позадина, само украс (css/style.css, „ПОЗАДИНИ“) -->
+  <section class="section" id="za-nas">
+    <div class="gymbg gymbg--float" aria-hidden="true">
+      <svg class="gymbg__defs" width="0" height="0">
+        <symbol id="g-bucica" viewBox="0 0 120 60"><path d="M42 26h36v8H42zM30 10h12v40H30zM18 16h12v28H18zM10 25h8v10h-8zM78 10h12v40H78zM90 16h12v28H90zM102 25h8v10h-8z"/></symbol>
+        <symbol id="g-girja" viewBox="0 0 80 100"><path d="M24 46 18 22Q16 6 40 6t22 16l-6 24M32 42l-4-18q-1-8 12-8t12 8l-4 18"/><circle cx="40" cy="66" r="28"/><circle cx="40" cy="66" r="12"/></symbol>
+        <symbol id="g-teg" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="36"/><circle cx="100" cy="100" r="12"/><path d="M76 40a64 64 0 0 1 48 0l-6 16a48 48 0 0 0-36 0zM164 112a64 64 0 0 1-24 40l-11-13a48 48 0 0 0 18-30zM36 112a64 64 0 0 0 24 40l11-13a48 48 0 0 1-18-30z"/></symbol>
+      </svg>
+      <div class="floats"><svg><use href="#g-bucica"/></svg><svg><use href="#g-teg"/></svg><svg><use href="#g-girja"/></svg><svg><use href="#g-bucica"/></svg><svg><use href="#g-girja"/></svg><svg><use href="#g-teg"/></svg><svg><use href="#g-bucica"/></svg><svg><use href="#g-girja"/></svg></div>
+    </div>
+    <div class="container">
+      <div class="hall__head">
+        <div>
+          <p class="eyebrow">За нас</p>
+          <h2>Зошто <span>Gym Time Olympia?</span></h2>
+        </div>
+        <p class="hall__sub">Опрема, екипа и енергија на едно место. Дојди еднаш и ќе видиш зошто се враќаат.</p>
+      </div>
+      <div class="bento">
+        <article class="tile tile--gear">
+          <svg class="art art--bar" viewBox="0 0 640 260" aria-hidden="true">
+            <g class="art__lift"><path class="art__steel" d="M40 124h560v12H40z"/><path class="art__steel" d="M196 112h12v36h-12zM432 112h12v36h-12z"/><rect class="load load--1 load--l" x="168" y="38" width="26" height="184" rx="7"/><rect class="load load--2 load--l" x="138" y="38" width="26" height="184" rx="7"/><rect class="load load--3 load--l" x="112" y="54" width="22" height="152" rx="7"/><rect class="load load--4 load--l" x="90" y="72" width="18" height="116" rx="7"/><rect class="load load--1" x="446" y="38" width="26" height="184" rx="7"/><rect class="load load--2" x="476" y="38" width="26" height="184" rx="7"/><rect class="load load--3" x="506" y="54" width="22" height="152" rx="7"/><rect class="load load--4" x="532" y="72" width="18" height="116" rx="7"/></g>
+          </svg>
+          <div class="kg" aria-hidden="true"><b>20</b><b>70</b><b>120</b><b>160</b><b>190</b><small>KG</small></div>
+          <div class="tile__text">
+            <h3>Модерна опрема</h3>
+            <p>Слободни тегови, справи и кардио зона за секое ниво, од почетници до напредни.</p>
+          </div>
+        </article>
+        <article class="tile tile--crew">
+          <svg class="art art--crew" viewBox="0 0 440 190" aria-hidden="true"><g class="eq"><path d="M10 180V40"/><path d="M30 180V40"/><path d="M50 180V40"/><path d="M70 180V40"/><path d="M90 180V40"/><path d="M110 180V40"/><path d="M130 180V40"/><path d="M150 180V40"/><path d="M170 180V40"/><path d="M190 180V40"/><path d="M210 180V40"/><path d="M230 180V40"/><path d="M250 180V40"/><path d="M270 180V40"/><path d="M290 180V40"/><path d="M310 180V40"/><path d="M330 180V40"/><path d="M350 180V40"/><path d="M370 180V40"/><path d="M390 180V40"/><path d="M410 180V40"/><path d="M430 180V40"/></g><g transform="translate(60 0)"><ellipse cx="0" cy="176" rx="24" ry="4"/><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g><g transform="translate(140 0)"><ellipse cx="0" cy="176" rx="24" ry="4"/><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g><g transform="translate(220 0)"><ellipse cx="0" cy="176" rx="24" ry="4"/><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g><g transform="translate(300 0)"><ellipse cx="0" cy="176" rx="24" ry="4"/><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g><g transform="translate(380 0)"><ellipse cx="0" cy="176" rx="24" ry="4"/><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g></svg>
+          <div class="tile__text">
+            <h3>Групни тренинзи</h3>
+            <p>Тренирај со екипа. Енергијата на групата те турка понатаму секој ден.</p>
+          </div>
+        </article>
+        <article class="tile tile--rope">
+          <svg class="art art--rope" viewBox="0 0 440 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g class="rope rope--1"><path d="M0 64q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0"/><path class="rope__braid" d="M0 64q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0q45 -82 90 0q45 82 90 0"/></g><g class="rope rope--2"><path d="M0 112q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0"/><path class="rope__braid" d="M0 112q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0q45 -86 90 0q45 86 90 0"/></g></svg>
+          <div class="tile__text">
+            <h3>Функционален тренинг</h3>
+            <p>Сила, кондиција и мобилност преку тренинзи што ги користиш и надвор од теретаната.</p>
+          </div>
+        </article>
+        <article class="tile tile--map">
+          <svg class="art art--map" viewBox="0 0 560 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g class="map__road"><path d="M-20 90 580 10M-20 200 580 120M-20 310 580 230M90-20 150 340M250-20 310 340M410-20 470 340"/></g><g class="map__lane"><path d="M-20 146 580 66M-20 256 580 176M170-20 230 340M330-20 390 340M490-20 550 340"/></g>
+            <path class="map__way" d="M20 304 129 290 118 182 283 160 300 158"/>
+            <g transform="translate(300 158)"><circle class="map__ring" r="22"/><circle class="map__ring map__ring--2" r="22"/><g class="map__pin"><path d="M0 0C-7-16-27-28-27-48a27 27 0 0 1 54 0C27-28 7-16 0 0z"/><circle cy="-48" r="10"/></g></g>
+          </svg>
+          <div class="tile__text">
+            <h3>Одлична локација</h3>
+            <p>Во ТЦ Олимпико, Тафталиџе. Лесно до нас, лесно да не пропуштиш тренинг.</p>
+            <a class="tile__link" href="https://www.google.com/maps/search/?api=1&query=GymTime+Olympia+Skopje" target="_blank" rel="noopener">Отвори во Google Maps<span aria-hidden="true">&nbsp;↗</span></a>
+          </div>
+        </article>
+        <article class="tile tile--week">
+          <p class="week__num"><b>7</b>/7</p>
+          <div class="week" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="tile__text">
+            <h3>Секој ден</h3>
+            <p class="status" data-status><i></i><span>Работиме секој ден од 06:00</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- РЕЦЕНЗИИ (само вистински, од js/reviews.js) -->
+  <section class="reviews" id="recenzii" hidden aria-labelledby="reviewsTitle">
+    <div class="container">
+      <div class="hall__head">
+        <div>
+          <p class="eyebrow">Рецензии</p>
+          <h2 id="reviewsTitle">Што велат <span>за нас</span></h2>
+        </div>
+        <a class="reviews__all" href="https://www.google.com/maps/search/?api=1&query=GymTime+Olympia+Skopje" target="_blank" rel="noopener">Сите рецензии на Google<span aria-hidden="true">&nbsp;↗</span></a>
+      </div>
+      <div class="reviews__grid">
+        <!-- рецензиите ги реди js/main.js од js/reviews.js -->
+        <div class="voices" id="reviewsList" role="group" aria-labelledby="reviewsTitle"></div>
+        <div class="tile tile--rate">
+          <div class="rate" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.900l-6.400 3.500 1.400-7.100-5.300-5 7.200-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.900l-6.400 3.500 1.400-7.100-5.300-5 7.200-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.900l-6.400 3.500 1.400-7.100-5.300-5 7.200-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.900l-6.400 3.500 1.400-7.100-5.300-5 7.200-.9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.900l-6.400 3.500 1.400-7.100-5.300-5 7.200-.9z"/></svg></div>
+          <div class="tile__text">
+            <h3>Тренираш кај нас?</h3>
+            <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJH7FFVAAVVBMReDI8-RGwkl0" target="_blank" rel="noopener">Остави рецензија<span class="vh"> на Google</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРОГРАМИ -->
+  <section class="section section--dark" id="programi">
+    <div class="gymbg gymbg--ekg" aria-hidden="true">
+      <div class="ekg ekg--low"><svg viewBox="0 0 1600 240" preserveAspectRatio="xMidYMid slice"><path d="M0 170H330l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H700l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H1270l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H1600"/></svg><div class="ekg__run"><div><svg viewBox="0 0 1600 240" preserveAspectRatio="xMidYMid slice"><path d="M0 170H330l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H700l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H1270l14-16 14 16h16l10 14 18-120 20 150 14-44h18l16-22 18 22H1600"/></svg></div></div></div>
+    </div>
+    <div class="container">
+      <div class="hall__head">
+        <div>
+          <p class="eyebrow">Програми</p>
+          <h2>Избери како <span>тренираш</span></h2>
+        </div>
+        <p class="hall__sub">Сам, со екипа или на полна брзина. Пробај и најди го своето темпо.</p>
+      </div>
+      <div class="progs">
+        <article class="prog prog--1 on">
+          <svg class="scene" viewBox="0 0 640 380" aria-hidden="true">
+            <path class="gym__frame" d="M210 350V34h340M390 350V62M184 350h232"/>
+              <g class="gym__low"><rect x="236" y="274" width="128" height="20" rx="4"/><rect x="236" y="298" width="128" height="20" rx="4"/><rect x="236" y="322" width="128" height="20" rx="4"/></g>
+              <path class="gym__rope" d="M300 160V62"/>
+              <g class="gym__up"><rect x="236" y="154" width="128" height="20" rx="4"/><rect x="236" y="178" width="128" height="20" rx="4"/><rect x="236" y="202" width="128" height="20" rx="4"/><rect x="236" y="226" width="128" height="20" rx="4"/><rect x="236" y="250" width="128" height="20" rx="4"/><path class="gym__pin" d="M364 260h26"/></g>
+              <path class="gym__rope" d="M300 62 324 38H496"/><g transform="translate(324 62)"><g class="gym__wheel"><circle r="24"/><circle r="5"/><path d="M0-24V24M-24 0H24"/></g></g><g transform="translate(496 62)"><g class="gym__wheel"><circle r="24"/><circle r="5"/><path d="M0-24V24M-24 0H24"/></g></g>
+              <path class="gym__rope gym__pull" d="M520 62v106"/><g class="gym__down"><path class="gym__grip" d="M452 192l20-18h96l20 18"/></g>
+          </svg>
+          <span class="prog__num" aria-hidden="true">01</span><span class="prog__plus" aria-hidden="true"></span>
+          <div class="prog__text">
+            <h3>Фитнес</h3>
+            <div class="prog__more"><div>
+              <p>Слободен тренинг во теретаната со целосна опрема. Тренираш по свој план и свое темпо.</p>
+              <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn">Дојди на пробен тренинг</a>
+            </div></div>
+          </div>
+        </article>
+        <article class="prog prog--2">
+          <svg class="scene" viewBox="0 0 640 380" aria-hidden="true">
+            <g class="beams"><path d="M120-20 20 420h150z"/><path d="M250-20 190 420h150z"/><path d="M390-20 300 420h150z"/><path d="M520-20 470 420h150z"/></g>
+              <ellipse class="party__floor" cx="320" cy="262" rx="190" ry="24"/><g transform="translate(320 26) scale(1.32)"><g class="jack"><circle cx="0" cy="52" r="13"/><path d="M0 78v40" class="jack__core"/><path class="jack__a" d="M0 78v40"/><path class="jack__a jack__a--r" d="M0 78v40"/><path class="jack__l" d="M0 118v52"/><path class="jack__l jack__l--r" d="M0 118v52"/></g></g>
+              <g class="fans"><g transform="translate(60 330) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g><g transform="translate(164 344) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g><g transform="translate(268 330) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g><g transform="translate(372 344) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g><g transform="translate(476 330) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g><g transform="translate(580 344) scale(1)"><g class="fan"><circle cy="-34" r="17"/><path d="M-32 60v-32a32 32 0 0 1 64 0v32z"/><path class="fan__arm" d="M-27 16-44-34M27 16 44-34"/></g></g></g>
+          </svg>
+          <span class="prog__num" aria-hidden="true">02</span><span class="prog__plus" aria-hidden="true"></span>
+          <div class="prog__text">
+            <h3>Групни тренинзи</h3>
+            <div class="prog__more"><div>
+              <p>Водени тренинзи во група, со тренер и музика. Идеално за мотивација и дружење.</p>
+              <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn">Дојди на пробен тренинг</a>
+            </div></div>
+          </div>
+        </article>
+        <article class="prog prog--3">
+          <svg class="scene" viewBox="0 0 640 380" aria-hidden="true">
+            <path class="swing__arc" d="M128 184A330 330 0 0 0 512 184"/><path class="swing__arc swing__arc--2" d="M96 222A384 384 0 0 0 544 222"/><ellipse class="swing__shade" cx="320" cy="342" rx="92" ry="10"/><g class="swing swing--4"><use href="#g-girja" x="238" y="86" width="164" height="205"/></g><g class="swing swing--3"><use href="#g-girja" x="238" y="86" width="164" height="205"/></g><g class="swing swing--2"><use href="#g-girja" x="238" y="86" width="164" height="205"/></g><g class="swing swing--1"><use href="#g-girja" x="238" y="86" width="164" height="205"/></g>
+          </svg>
+          <span class="prog__num" aria-hidden="true">03</span><span class="prog__plus" aria-hidden="true"></span>
+          <div class="prog__text">
+            <h3>Функционален</h3>
+            <div class="prog__more"><div>
+              <p>Динамични тренинзи за сила, експлозивност и издржливост на целото тело.</p>
+              <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn">Дојди на пробен тренинг</a>
+            </div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛКУЛАТОР ЗА МАКСИМУМ (1RM) -->
+  <section class="section rm" id="kalkulator">
+    <div class="gymbg gymbg--lift" aria-hidden="true">
+      <div class="lift"><svg viewBox="0 0 1200 260">
+        <path d="M250 124h700v12H250z"/>
+        <g class="lift__l"><path d="M40 124h210v12H40z"/><path fill="#0b0b0c" d="M232 108h14v44h-14zM196 30h30v200h-30zM160 30h30v200h-30zM130 66h24v128h-24zM106 92h18v76h-18z"/></g>
+        <g class="lift__r"><path d="M950 124h210v12H950z"/><path fill="#0b0b0c" d="M954 108h14v44h-14zM974 30h30v200h-30zM1010 30h30v200h-30zM1046 66h24v128h-24zM1076 92h18v76h-18z"/></g>
+      </svg></div>
+    </div>
+    <div class="container rm__inner">
+      <div class="rm__intro">
+        <p class="eyebrow">Калкулатор</p>
+        <h2>Колку можеш <span>да кренеш?</span></h2>
+        <p>Внеси ја најдобрата серија од последниот тренинг и дознај го твојот проценет максимум за едно повторување (1RM), заедно со тежините за секој тип тренинг.</p>
+      </div>
+      <div class="rm__card">
+        <div class="rm__inputs">
+          <div class="rm__field">
+            <div class="rm__label"><label for="rmWeight">Тежина</label><output id="rmWeightOut">100 кг</output></div>
+            <div class="rm__row">
+              <button type="button" class="rm__step" data-target="rmWeight" data-dir="-1" aria-label="Намали тежина">−</button>
+              <input type="range" id="rmWeight" min="20" max="300" step="2.5" value="100">
+              <button type="button" class="rm__step" data-target="rmWeight" data-dir="1" aria-label="Зголеми тежина">+</button>
+            </div>
+          </div>
+          <div class="rm__field">
+            <div class="rm__label"><label for="rmReps">Повторувања</label><output id="rmRepsOut">5</output></div>
+            <div class="rm__row">
+              <button type="button" class="rm__step" data-target="rmReps" data-dir="-1" aria-label="Намали повторувања">−</button>
+              <input type="range" id="rmReps" min="1" max="12" step="1" value="5">
+              <button type="button" class="rm__step" data-target="rmReps" data-dir="1" aria-label="Зголеми повторувања">+</button>
+            </div>
+          </div>
+        </div>
+        <div class="rm__result">
+          <span>Проценет максимум (1RM)</span>
+          <strong id="rmMax">117.5<small>кг</small></strong>
+        </div>
+        <ul class="rm__table" id="rmTable"></ul>
+        <p class="rm__note">Епли формула · заокружено на 2,5 кг · само проценка</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦЕНИ -->
+  <!-- Цените, работното време, известувањето, рецензиите и контактот ги менува сопственикот од панелот (panel/, README). Ознаките [..] не смеат да се бришат -->
+  <section class="section section--dark" id="ceni">
+    <div class="gymbg gymbg--plates" aria-hidden="true">
+      <svg><use href="#g-teg"/></svg><svg><use href="#g-teg"/></svg>
+    </div>
+    <div class="container">
+      <div class="hall__head">
+        <div>
+          <p class="eyebrow">Ценовник</p>
+          <h2>Членарини</h2>
+        </div>
+        <p class="hall__sub">За актуелни цени и попусти пиши ни на <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener">Instagram</a>.</p>
+      </div>
+      <div class="prices"><!--[prices]-->
+        <article class="price">
+          <h3>Дневен тренинг</h3>
+          <p class="price__amount">300 <small>ден.</small></p>
+          <ul>
+            <li>Еден влез во теретана</li>
+            <li>Целосна опрема</li>
+          </ul>
+        </article>
+        <article class="price">
+          <h3>Половина месец</h3>
+          <p class="price__amount">900 <small>ден.</small></p>
+          <ul>
+            <li>Неограничени влезови</li>
+            <li>Целосна опрема</li>
+          </ul>
+        </article>
+        <article class="price price--featured">
+          <span class="price__badge">Најпопуларно</span>
+          <h3>Месечна членарина</h3>
+          <p class="price__amount">1600 <small>ден.</small></p>
+          <ul>
+            <li>Неограничени влезови</li>
+            <li>Целосна опрема</li>
+            <li>Совет од тренер</li>
+          </ul>
+        </article>
+        <article class="price">
+          <h3>Сала + теретана</h3>
+          <p class="price__amount">2000 <small>ден.</small></p>
+          <ul>
+            <li>Месечна членарина</li>
+            <li>Водени групни тренинзи</li>
+            <li>Функционален тренинг</li>
+            <li>Пристап до салата</li>
+          </ul>
+        </article>
+        <article class="price">
+          <h3>Групни тренинзи</h3>
+          <p class="price__amount">___ <small>ден.</small></p>
+          <ul>
+            <li>Водени групни тренинзи</li>
+            <li>Функционален тренинг</li>
+          </ul>
+        </article>
+      <!--[/prices]--></div>
+    </div>
+  </section>
+
+  <!-- РАБОТНО ВРЕМЕ + ЛОКАЦИЈА -->
+  <!-- Работно време (потврдено од сопственикот на проектот) -->
+  <section class="section" id="rabotno-vreme" data-hours="{&quot;w&quot;:[[&quot;06:00&quot;,&quot;23:00&quot;],[&quot;06:00&quot;,&quot;23:00&quot;],[&quot;06:00&quot;,&quot;23:00&quot;],[&quot;06:00&quot;,&quot;23:00&quot;],[&quot;06:00&quot;,&quot;23:00&quot;],[&quot;06:00&quot;,&quot;22:00&quot;],[&quot;06:00&quot;,&quot;22:00&quot;]],&quot;x&quot;:{}}">
+    <div class="gymbg gymbg--watch" aria-hidden="true">
+      <svg class="watch" viewBox="0 0 400 440">
+        <path d="M182 4h36v18h-36zM192 22h16v20h-16zM338 82l14-14 14 14-14 14z"/>
+        <circle cx="200" cy="240" r="194"/><circle cx="200" cy="240" r="180"/>
+        <circle class="watch__ticks" cx="200" cy="240" r="166" pathLength="240"/><circle class="watch__marks" cx="200" cy="240" r="160" pathLength="240"/>
+        <g class="watch__min"><path d="M200 240V140"/></g><g class="watch__sec"><path d="M200 274V84"/></g><circle cx="200" cy="240" r="8"/>
+      </svg>
+    </div>
+    <div class="container info">
+      <div class="info__hours">
+        <p class="eyebrow">Отворено</p>
+        <h2>Работно <span>време</span></h2>
+        <table class="hours"><!--[hours]-->
+          <tr><td>Понеделник – Петок</td><td>06:00 – 23:00</td></tr>
+          <tr><td>Сабота – Недела</td><td>06:00 – 22:00</td></tr>
+        <!--[/hours]--></table><!--[days]--><!--[/days]-->
+        <div class="contact">
+          <a href="tel:078249903" class="btn">📞 078 249 903</a>
+          <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn btn--ghost">Instagram</a>
+        </div>
+      </div>
+      <div class="info__map" id="lokacija">
+        <p class="eyebrow">Локација</p>
+        <h2>Каде <span>сме?</span></h2>
+        <p class="address">ТЦ Олимпико, Тафталиџе, Скопје<br>Втора локација: Влае, Скопје</p>
+        <a class="map-card" href="https://www.google.com/maps/search/?api=1&query=GymTime+Olympia+Skopje" target="_blank" rel="noopener">
+          <span class="map-card__pin">📍</span>
+          <span class="map-card__text">
+            <strong>Gym Time Olympia</strong>
+            ТЦ Олимпико, Тафталиџе
+          </span>
+          <span class="btn btn--small">Отвори во Google Maps</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee marquee--alt" aria-hidden="true">
+    <div class="marquee__track"><div class="marquee__group"><span>Без изговори</span><span>Дојди на пробен тренинг</span><span>Gym Time Olympia</span><span>Сила</span><span>Енергија</span></div></div>
+  </div>
+
+  <!-- INSTAGRAM / CTA -->
+  <section class="cta">
+    <div class="gymbg gymbg--sparks" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="container cta__inner">
+      <h2>Над <span data-count="4500">4.500</span> луѓе веќе нè следат</h2>
+      <p>Следи нè на Instagram за тренинзи, новости и акции.</p>
+      <a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener" class="btn">@gymtimeolympia</a>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#pocetna" class="logo"><img src="img/logo.webp" alt="" width="34" height="34" class="logo__img">GYM TIME <span>OLYMPIA</span></a>
+          <p>Фитнес и групни тренинзи во Тафталиџе, Скопје.</p>
+        </div>
+        <div>
+          <h3>Контакт</h3>
+          <ul>
+            <li>ТЦ Олимпико, Тафталиџе, Скопје</li>
+            <li>Втора локација: Влае, Скопје</li>
+            <li><a href="tel:078249903">078 249 903</a></li>
+            <li><a href="https://www.instagram.com/gymtimeolympia/" target="_blank" rel="noopener">Instagram @gymtimeolympia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Работно време</h3>
+          <ul><!--[hoursShort]-->
+            <li>Пон – Пет: 06:00 – 23:00</li>
+            <li>Саб – Нед: 06:00 – 22:00</li>
+          <!--[/hoursShort]--></ul>
+        </div>
+        <div>
+          <h3>Правно</h3>
+          <ul>
+            <li><a href="privatnost/">Политика за приватност</a></li>
+            <li><a href="uslovi/">Услови за користење</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Gym Time Olympia. Сите права задржани.</p>
+        <p>Без колачиња и без следење.</p>
+      </div>
+    </div>
+    <p class="container credit"><span>Изработка</span> <b lang="en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c1 7.6 3.4 11 12 12-8.6 1-11 4.4-12 12-1-7.6-3.4-11-12-12 8.6-1 11-4.4 12-12z"/></svg>BELLATRIX <i>DESIGN</i></b></p>
+  </footer>
+
+  <script src="js/reviews.js?v=40dbf6aa4f"></script>
+  <script src="js/main.min.js?v=40dbf6aa4f"></script>
+</body>
+</html>

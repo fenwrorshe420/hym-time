@@ -1,0 +1,42 @@
+# Статичен сајт. Се објавува само папката dist/ (ја прави npm run build): без изворен код, снимки и фотографии
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# Безбедносни заглавија за сите страници.
+# Content-Security-Policy: прелистувачот смее да вчита само фајлови од овој сајт; отпечатоците (sha256) ги запишува npm run build
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'none'; script-src 'self' 'sha256-gRgELwbPSoEEvC9rMVUg16xgJ+Er2Km6m/MtQWa442Q=' 'sha256-Vjt8SI0J/A7S5IbKt9n+n6P4gHc8B0iqhCG8oZboNOY='; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+    Strict-Transport-Security = "max-age=31536000"
+
+# Кеширање: HTML секогаш свеж; CSS и JS имаат ознака ?v=… што се менува при секоја изградба, па смеат да се чуваат:
+# до 1 час без прашување, потоа се користи зачуваното, а новото се зема во позадина
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Cross-Origin-Resource-Policy = "same-origin"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=31536000"
+    Cross-Origin-Resource-Policy = "same-origin"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, stale-while-revalidate=31536000"
+    Cross-Origin-Resource-Policy = "same-origin"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
