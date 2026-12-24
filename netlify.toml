@@ -1,7 +1,8 @@
 # Статичен сајт. Се објавува само папката dist/ (ја прави npm run build): без изворен код, снимки и фотографии
 [build]
   publish = "dist"
-  command = "npm run build"
+  # Netlify нема PHP: панелот не се објавува таму (на VAMAS оди целата dist/)
+  command = "npm run build && rm -rf dist/admin"
 
 # Безбедносни заглавија за сите страници.
 # Content-Security-Policy: прелистувачот смее да вчита само фајлови од овој сајт; отпечатоците (sha256) ги запишува npm run build
